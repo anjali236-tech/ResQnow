@@ -528,7 +528,7 @@ RESQNOW was developed as an academic innovation project and presented at **Aavis
 
 The experience provided an opportunity to explore a real-world problem, develop a technology-based solution, and understand the importance of research, innovation, and practical implementation.
 
-[SYIT, ResQnow Poster.pdf](https://github.com/user-attachments/files/36885754/SYIT.ResQnow.Poster.pdf)
+<img width="1080" height="1080" alt="ResQnow Poster" src="https://github.com/user-attachments/assets/69d8285d-abef-44d8-acee-b14f6bd1ed9d" />
 
 
 ---
