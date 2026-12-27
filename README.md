@@ -108,6 +108,9 @@ The hardware component provides an alternative physical method of activating an 
 
 It is built around an ESP32 microcontroller and integrates GPS functionality, a physical activation mechanism, and supporting hardware modules.
 
+<img width="960" height="1280" alt="IoT Device" src="https://github.com/user-attachments/assets/8138aae1-cb42-4329-816a-ae693daf998c" />
+
+
 ### C. Authority / Control Dashboard
 
 The dashboard acts as the centralized monitoring interface.
@@ -524,6 +527,9 @@ Ultimately, RESQNOW demonstrates how connected technologies can be explored to a
 RESQNOW was developed as an academic innovation project and presented at **Aavishkar – the Research & Innovation Convention organised by the University of Mumbai**.
 
 The experience provided an opportunity to explore a real-world problem, develop a technology-based solution, and understand the importance of research, innovation, and practical implementation.
+
+[SYIT, ResQnow Poster.pdf](https://github.com/user-attachments/files/36885754/SYIT.ResQnow.Poster.pdf)
+
 
 ---
 
